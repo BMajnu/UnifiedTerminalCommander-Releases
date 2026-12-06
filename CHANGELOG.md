@@ -6,7 +6,8 @@
 - **Custom Frameless Titlebar:** Removed native Windows titlebar and menu bar; implemented a sleek frameless dark titlebar with custom logo and native Windows 11 Minimize / Maximize-Restore / Close controls.
 - **MCP Setup Redesign:** Rebranded `DevMode MCP` to **MCP Setup** with a clean full-width layout, prominent 3-Step Quick Start guide, large tactile action buttons, inline URL copy bar, and a full-page-wide updated `v2.2.0` Native MCP System Instructions card.
 - **Dedicated `Live Activity` Page:** Added a full 2-column Live Activity workspace (2nd sidebar page) with project switcher tabs, KPI cards, `All`/`Notes`/`Errors` filters, fold/unfold step details, `plan.md` progress, and AI Notes feed, plus a compact shortcut card on **Mission Control**.
-- **Plugins & Agent Skills Hub:** Added 1-click curated catalog (Remotion skill, Context7, Playwright, Sequential Thinking, Knowledge Graph Memory, GitHub MCP) and custom `mcpServers` JSON / `SKILL.md` installer.
+- **Plugins & Agent Skills Hub:** Added 1-click curated catalog (Remotion skill, Context7, Playwright, Sequential Thinking, Knowledge Graph Memory, GitHub MCP), custom `mcpServers` JSON / `SKILL.md` installer, **AI & Manual `.ZIP`/Codebase Plugin Installer (`install_plugin` + Browse `.ZIP`)** with silent extraction.
+- **Ultra-Fast `browser_control`:** Added 8s idle-cached CDP debugger sessions, single-IPC in-page `MutationObserver` wait, event-driven tab completion, and Trusted-Types/CSP auto-fallback.
 - **Remote Tunnel Modes:** Added **Quick Tunnel** (default, zero-config), **ngrok Free Static Domain**, and **Cloudflare Named Tunnel** with zero hardcoded personal links.
 - **Stability & Security:** Hardened expired `bg_*` PTY session handling, added `Cross-Origin-Resource-Policy: cross-origin` + HTTPS `/icon.png` connector icon support, and zero-popup `FULL_AUTO` MCP tool annotations.
 
