@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bmajnu.github.io/UnifiedTerminalCommander-Releases/sitemap.xml

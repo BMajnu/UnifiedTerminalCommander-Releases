@@ -1,71 +1,85 @@
-# Unified Terminal Commander — Official Releases & Docs
+<div align="center">
 
-**Unified Terminal Commander** is a native Windows desktop MCP (Model Context Protocol) Host & AI Coding Bridge that connects your local Windows workstation (PowerShell PTY, surgical file editing, ripgrep search, live browser control, desktop UI inspection, and Plugins/Skills) directly to **Google Gemini**, **Claude**, **ChatGPT**, **DeepSeek**, **Qwen**, **Kimi**, **Grok**, **Cursor**, and any MCP-compatible AI client.
+# Unified Terminal Commander — Zero-Credit AI Coding MCP Host for Windows
 
-> **Latest Release:** **App `v2.2.0`** · **Browser Extension `v3.0.0`**
+**Code directly on your Windows PC with `$0` API credits & zero monthly IDE overages.**
+Connect **Google Gemini, AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi, Grok & Cursor** directly to your local PowerShell terminal, codebase, Git, and live browser via native **Model Context Protocol (MCP)**.
+
+[![Download Installer v2.2.0](https://img.shields.io/badge/⬇_Download_Windows_Installer-v2.2.0_(132_MB)-0284c7?style=for-the-badge)](https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe)
+[![Live Landing Page & HTML Preview](https://img.shields.io/badge/🌐_Live_Landing_Page_&_Interactive_Preview-Open_Site-10b981?style=for-the-badge)](https://bmajnu.github.io/UnifiedTerminalCommander-Releases/)
+[![Extension v3.0.0](https://img.shields.io/badge/Browser_Extension-v3.0.0-6366f1?style=for-the-badge)](#-browser-extension-setup-v300)
+
+**[English Documentation](#-english-documentation) · [বাংলা ডকুমেন্টেশন (Bengali)](#-বাংলা-ডকুমেন্টেশন-zero-credit-ai-coding) · [Interactive Page-by-Page Screenshots](#-page-by-page-screenshots-v220)**
+
+</div>
 
 ---
 
-## Download (Windows 10 / 11 x64)
+## Why Zero-Credit / Zero-Cost AI Coding?
 
-- **Windows Installer (`.exe`):** [Download `UnifiedTerminalCommander-Setup-2.2.0.exe`](https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe)
-- **All Releases:** [View Releases Page](https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases)
+Paid AI IDEs burn `$20–$200+/month` in fast-request credits and token overages. **Unified Terminal Commander** bridges the web AI chats you already use (**Gemini, Claude, ChatGPT, DeepSeek, Qwen, Kimi, Grok**) directly to your local Windows workstation—giving you **37+ native MCP tools** (stateful PowerShell PTY, surgical file editing, ripgrep search, Git inspection, live browser control, desktop UI automation, and Plugins/Skills) with **`$0` extra API credit burn**.
 
-No administrator privileges are required. The installer installs cleanly into `%LOCALAPPDATA%\Programs\UnifiedTerminalCommander` and automatically syncs the **Browser Extension (`v3.0.0`)** to `%LOCALAPPDATA%\UnifiedTerminalCommander\light-mcp-extension`.
+| Feature | Paid Credit-Based IDEs | **Unified Terminal Commander `v2.2.0`** |
+| :--- | :--- | :--- |
+| **Extra API / Credit Cost** | `$20–$200+/mo` with rate limits | **`$0` Extra Cost** — uses your existing AI web chats |
+| **Local Workstation Access** | Locked to one editor | **37+ MCP Tools** (PowerShell PTY, `edit_block`, ripgrep, Git, Browser, Desktop UI) |
+| **Multi-Codebase Coding** | Heavy RAM per IDE window | **Per-tab floating HUD** + isolated per-project `plan.md` |
+| **Plugins & Agent Skills** | Manual JSON setup | **1-Click Hub** (Remotion, Context7, GitHub MCP, Playwright, Memory) |
 
 ---
 
-## 3-Step Quick Start (Remote MCP — Works in 30 Seconds)
+## English Documentation
 
-Connect **Gemini**, **Claude**, **ChatGPT**, or **Cursor** directly to your Windows PC over an encrypted HTTPS tunnel:
+### 3-Step Quick Start (30 Seconds)
 
-1. **Start Tunnel**
-   Open **Unified Terminal Commander** → click **MCP Setup** (from the sidebar or Mission Control dashboard).
-   - Pick **Quick Tunnel** (instant, zero login required) or **ngrok Free Static Domain** (permanent fixed URL that never changes across restarts).
-   - Click **Start Tunnel**.
-2. **Copy MCP URL**
-   Click **Copy URL** to copy your private `https://<your-tunnel>/mcp/<secret-token>` endpoint.
+1. **Install & Start Tunnel**
+   Download and run [`UnifiedTerminalCommander-Setup-2.2.0.exe`](https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe) (no admin privileges required). Open **MCP Setup**, choose **Quick Tunnel** (instant, zero login) or **ngrok Free Static Domain** (permanent fixed URL), and click **Start Tunnel**.
+2. **Copy Private MCP URL**
+   Click **Copy URL** to copy your encrypted `https://<your-tunnel>/mcp/<secret-token>` endpoint. All local `/api/*` and `/health` routes remain strictly blocked (`403`) over the tunnel.
 3. **Connect Your AI Client**
-   Click **Open Gemini** (or open Claude / ChatGPT / Cursor) → **Add MCP Server** → paste your endpoint URL and save.
+   Open **Gemini**, **Claude**, **ChatGPT**, or **Cursor** → **Add MCP Server** → paste your URL and save.
 
-> **Tip (Free Permanent URL with ngrok):** Sign in at `dashboard.ngrok.com` → claim 1 free static domain under **Domains** and copy **Your Authtoken** → select **ngrok Free Static Domain** in **MCP Setup**, paste both, click **Save**, and enable **Auto-Start on App Launch**.
+### Browser Extension Setup (`v3.0.0`)
 
----
-
-## Browser Extension Setup (`v3.0.0`)
-
-The companion browser extension powers the **compact floating Live Activity HUD** (with automatic per-tab codebase isolation), **Smart Model Routing** (English & Bengali Gemini UI in both compact and full window), and **Local MCP Bridge** across 23+ AI chat platforms.
-
-1. Open `chrome://extensions` (Chrome) or `brave://extensions` (Brave) or `edge://extensions` (Edge).
-2. Enable **Developer mode** (top-right toggle).
-3. Click **Load unpacked** and select:
-   ```text
-   %LOCALAPPDATA%\UnifiedTerminalCommander\light-mcp-extension
-   ```
-   *(You can also open this folder directly from the app's **Bridge & Setup** tab.)*
-4. Refresh your open AI chat tabs.
+1. Open `chrome://extensions` (Chrome), `brave://extensions` (Brave), or `edge://extensions` (Edge).
+2. Turn on **Developer mode** (top right) → click **Load unpacked**.
+3. Select `%LOCALAPPDATA%\UnifiedTerminalCommander\light-mcp-extension` (auto-synced by the installer) and refresh your AI chat tabs.
 
 ---
 
-## Key Features (`v2.2.0` / Extension `v3.0.0`)
+## বাংলা ডকুমেন্টেশন (Zero-Credit AI Coding)
 
-- **Frameless Native-Style Desktop UI:** Custom dark titlebar with native Windows 11 Minimize / Maximize / Close controls and zero menu-bar clutter.
-- **Dedicated `Live Activity` Workspace:** Real-time per-project step-by-step timeline with fold/unfold details, `plan.md` progress tracker, KPI cards, and AI Notes feed.
-- **Multi-Codebase Tab Isolation:** Work on multiple repositories side-by-side in separate browser tabs—each tab's floating HUD automatically tracks its own codebase.
-- **Dual-Mode Architecture (Zero Conflict):** Local MCP (`127.0.0.1:3456`) and Remote HTTPS MCP (`/mcp/<secret>`) run simultaneously without interfering with each other; all local `/api/*` and `/health` routes stay strictly blocked (`403`) over remote tunnels.
-- **Plugins & Agent Skills Hub:** 1-click install for curated Agent Skills (`SKILL.md`, e.g. Remotion) and external MCP servers (Context7, Playwright, Sequential Thinking, Memory, GitHub) merged into your single endpoint.
-- **37 Built-In Workstation Tools:** Stateful PowerShell PTY (`node-pty` + `@xterm/headless`) with non-blocking `bg_*` sessions, surgical `edit_block` / `patch_file_lines`, ripgrep `start_search`, read-only `git_inspect`, `browser_control`, `capture_screenshot`, and HITL security governance (`ASK`, `AUTO SAFE`, `FULL AUTO`).
+> **অটো-ভাষা ল্যান্ডিং পেজ:** বাংলাদেশ বা বাংলা লোকেশন থেকে ভিজিট করলে [লাইভ ল্যান্ডিং পেজ ও ইন্টারেক্টিভ HTML প্রিভিউ](https://bmajnu.github.io/UnifiedTerminalCommander-Releases/) স্বয়ংক্রিয়ভাবে **বাংলায়** প্রদর্শিত হয় (এবং ১-ক্লিকে `EN | বাংলা` পরিবর্তন করা যায়)।
+
+### জিরো ক্রেডিট ও বিনা খরচে প্রফেশনাল AI কোডিং
+প্রতি মাসে `$20–$200` খরচ করে পেইড IDE ক্রেডিট কেনার প্রয়োজন নেই। **Unified Terminal Commander (`v2.2.0`)** আপনার সাধারণ **Google Gemini, AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi ও Grok** চ্যাটকে সরাসরি আপনার Windows পিসির ফাইল সিস্টেম, লাইভ PowerShell টার্মিনাল, Git এবং ব্রাউজারের সাথে যুক্ত করে—কোনো অতিরিক্ত API ক্রেডিট ছাড়াই।
+
+### মাত্র ৩০ সেকেন্ডে ৩ ধাপে সেটআপ
+1. **ইনস্টল ও টানেল চালু করুন:** [`UnifiedTerminalCommander-Setup-2.2.0.exe`](https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe) রান করুন (অ্যাডমিন পারমিশন লাগবে না)। অ্যাপে **MCP Setup** পেজে গিয়ে **Quick Tunnel** (লগইন ছাড়াই তাৎক্ষণিক) অথবা ফ্রি স্থায়ী লিংকের জন্য **ngrok Free Static Domain** বেছে **Start Tunnel** ক্লিক করুন।
+2. **প্রাইভেট MCP লিংক কপি করুন:** **Copy URL** বাটনে ক্লিক করে আপনার এনক্রিপ্টেড `https://.../mcp/<secret>` লিংকটি কপি করুন।
+3. **AI চ্যাট ও এক্সটেনশন `v3.0.0` যুক্ত করুন:** Gemini / Claude / ChatGPT / Cursor-এ **Add MCP Server**-এ URL পেস্ট করুন এবং `chrome://extensions` থেকে `%LOCALAPPDATA%\UnifiedTerminalCommander\light-mcp-extension` লোড করুন।
+
+---
+
+## Page-by-Page Screenshots (`v2.2.0`)
+
+> **Want the interactive experience with zoom & Bengali/English auto-switching?** [Open the Live HTML Landing Page →](https://bmajnu.github.io/UnifiedTerminalCommander-Releases/)
+
+| 1. Mission Control (Frameless UI & Live Terminal) | 2. Live Activity (Per-Project Timeline & `plan.md`) |
+| :---: | :---: |
+| ![Mission Control](docs/screenshots/01-mission-control.png) | ![Live Activity](docs/screenshots/02-live-activity.png) |
+
+| 3. MCP Setup (3-Step Guide & Full-Width Prompt) | 4. Plugins & Agent Skills Hub (1-Click Catalog) |
+| :---: | :---: |
+| ![MCP Setup](docs/screenshots/03-mcp-setup.png) | ![Plugins & Skills](docs/screenshots/04-plugins-skills.png) |
+
+| 5. Smart AI Router & Multi-Key Pool | 6. Bridge & Extension `v3.0.0` Setup |
+| :---: | :---: |
+| ![AI Router](docs/screenshots/05-ai-router.png) | ![Bridge & Setup](docs/screenshots/06-bridge-setup.png) |
 
 ---
 
 ## Security & Privacy
-
-- All remote traffic is restricted strictly to your randomly generated `/mcp/<secret-token>` path (rotatable in 1 click).
-- No hardcoded domains, API keys, or credentials are bundled in the app.
-- Your personal settings, tunnel tokens, and keys are stored locally on your machine under `%LOCALAPPDATA%\UnifiedTerminalCommander\`.
-
----
-
-## Support
-
-Built by **TechZone IT** (`BMajnu`). For bug reports or feature requests, open an issue in this repository.
+- Zero hardcoded domains, API keys, or personal credentials in the app or installer.
+- Remote MCP access is strictly isolated to your randomly generated `/mcp/<secret-token>` path (rotatable in 1 click).
+- Built by **TechZone IT (`BMajnu`)** · See full [`CHANGELOG.md`](CHANGELOG.md).
