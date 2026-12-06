@@ -6,7 +6,7 @@
   <title>Unified Terminal Commander v2.2.0 — Free Zero-Credit AI Coding MCP Host for Windows</title>
   <meta name="description" content="Zero-credit, zero-API-cost AI coding on Windows. Connect Gemini, Claude, ChatGPT, DeepSeek, Qwen, Kimi & Cursor directly to your local PowerShell terminal, files, Git, and live browser via MCP. Free Cursor alternative." />
   <meta name="keywords" content="Unified Terminal Commander, free AI coding, zero credit coding, zero API cost coding, MCP server Windows, Model Context Protocol, Gemini MCP, Claude MCP, ChatGPT MCP, Cursor alternative free, local PowerShell PTY, Chrome extension MCP, Bangladesh developer tools" />
-  <meta name="author" content="TechZone IT (BMajnu)" />
+  <meta name="author" content="Badiuzzaman Majnu — TechZone IT" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/" />
   <link rel="alternate" hreflang="en" href="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/?lang=en" />
@@ -45,7 +45,18 @@
       "screenshot": "https://bmajnu.github.io/UnifiedTerminalCommander-Releases/screenshots/01-mission-control.png",
       "featureList": "Zero-credit AI coding, 37+ Windows MCP tools, Stateful PowerShell PTY, Surgical edit_block, Ripgrep search, Live Activity workspace, Plugins & Agent Skills Hub, Browser Extension v3.0.0",
       "description": "Free zero-credit, zero-API-cost Windows MCP Host and Browser Extension bridging Google Gemini, AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi, and Cursor to your local PowerShell terminal, codebase, and browser.",
-      "author": { "@type": "Organization", "name": "TechZone IT (BMajnu)", "url": "https://github.com/BMajnu" },
+      "author": {
+        "@type": "Person",
+        "name": "Badiuzzaman Majnu",
+        "url": "https://github.com/BMajnu",
+        "sameAs": ["https://github.com/BMajnu", "https://www.facebook.com/bmajnu786"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechZone IT",
+        "address": "Station Road, Aditmari, Lalmonirhat, Bangladesh",
+        "telephone": "+8801796072129"
+      },
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
     },
     {
@@ -289,6 +300,89 @@
     .lightbox.open { display: flex; }
     .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 12px; border: 1px solid var(--cyan); }
 
+    /* Developer & Organization Cards (App Signature Layout) */
+    .dev-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;
+    }
+    .profile-card {
+      background: linear-gradient(160deg, rgba(16, 26, 48, 0.96), rgba(11, 18, 34, 0.98));
+      border: 1px solid var(--border); border-radius: 18px; padding: 24px 22px;
+      display: flex; flex-direction: column; gap: 16px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .profile-card:hover { border-color: rgba(56, 189, 248, 0.45); transform: translateY(-2px); }
+    .profile-card.org-card:hover { border-color: rgba(250, 204, 21, 0.45); }
+    .profile-card-head {
+      display: flex; align-items: center; gap: 10px;
+      padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .profile-card-head h3 { font-size: 16px; color: #f8fafc; font-weight: 700; }
+    .profile-icon {
+      width: 34px; height: 34px; border-radius: 10px;
+      display: inline-flex; align-items: center; justify-content: center; font-size: 17px;
+    }
+    .profile-icon.ic-purple { background: rgba(168, 85, 247, 0.16); border: 1px solid rgba(168, 85, 247, 0.35); }
+    .profile-icon.ic-gold { background: rgba(250, 204, 21, 0.14); border: 1px solid rgba(250, 204, 21, 0.35); }
+    .profile-center {
+      display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px;
+    }
+    .dev-avatar-ring {
+      width: 96px; height: 96px; border-radius: 999px; padding: 3px;
+      background: linear-gradient(135deg, var(--cyan), var(--purple));
+      box-shadow: 0 0 24px rgba(56, 189, 248, 0.28);
+    }
+    .dev-avatar-img {
+      width: 100%; height: 100%; border-radius: 999px; object-fit: cover; display: block;
+      background: #0f172a;
+    }
+    .org-logo-frame {
+      width: 96px; height: 96px; border-radius: 18px; padding: 8px;
+      background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(250, 204, 21, 0.32);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 22px rgba(250, 204, 21, 0.12);
+    }
+    .org-logo-img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .profile-name { font-size: 20px; font-weight: 800; color: #f8fafc; margin-top: 2px; }
+    .profile-role { font-size: 13px; color: var(--cyan); font-weight: 600; }
+    .profile-quote { font-size: 13.5px; color: var(--muted); font-style: italic; max-width: 380px; }
+    .org-name { font-size: 20px; font-weight: 800; color: #fde047; margin-top: 2px; }
+    .org-name-bn { font-size: 15px; font-weight: 700; color: #e2e8f0; font-family: var(--font-bn); }
+    .org-slogan { font-size: 13.5px; color: var(--muted); font-family: var(--font-bn); }
+    .org-address-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 8px 14px; border-radius: 10px;
+      background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.25);
+      color: #cbd5e1; font-size: 12.5px; line-height: 1.4;
+      transition: all 0.15s ease;
+    }
+    .org-address-btn:hover { background: rgba(56, 189, 248, 0.16); color: #fff; text-decoration: none; }
+    .social-pill-row {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px;
+    }
+    .social-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 600;
+      border: 1px solid var(--border); background: var(--surface-2); color: #e2e8f0;
+      transition: all 0.15s ease;
+    }
+    .social-pill:hover { transform: translateY(-1px); text-decoration: none; }
+    .sp-whatsapp { border-color: rgba(34, 197, 94, 0.4); color: #86efac; background: rgba(34, 197, 94, 0.1); }
+    .sp-telegram { border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; background: rgba(56, 189, 248, 0.1); }
+    .sp-email { border-color: rgba(244, 63, 94, 0.4); color: #fda4af; background: rgba(244, 63, 94, 0.1); }
+    .sp-facebook { border-color: rgba(59, 130, 246, 0.45); color: #93c5fd; background: rgba(59, 130, 246, 0.12); }
+    .sp-phone { border-color: rgba(168, 85, 247, 0.4); color: #d8b4fe; background: rgba(168, 85, 247, 0.1); }
+    .sp-gold { border-color: rgba(250, 204, 21, 0.4); color: #fde047; background: rgba(250, 204, 21, 0.1); }
+    .sp-blue { border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; background: rgba(56, 189, 248, 0.1); }
+    .org-zones {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 4px;
+    }
+    .org-zones span {
+      font-size: 11.5px; font-weight: 600; padding: 4px 10px; border-radius: 7px;
+      background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+    }
+
     footer {
       border-top: 1px solid var(--border); padding: 32px 0; text-align: center;
       color: var(--muted); font-size: 13px;
@@ -297,7 +391,7 @@
 
     @media (max-width: 880px) {
       .metrics { grid-template-columns: repeat(2, 1fr); }
-      .cards-3, .gallery-grid { grid-template-columns: 1fr; }
+      .cards-3, .gallery-grid, .dev-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
     }
   </style>
@@ -315,6 +409,7 @@
         <a href="#zero-cost" data-i18n="nav_zero">Zero-Credit Coding</a>
         <a href="#preview" data-i18n="nav_preview">App Screenshots</a>
         <a href="#quickstart" data-i18n="nav_setup">3-Step Setup</a>
+        <a href="#developer" data-i18n="nav_dev">Developer</a>
         <a href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases" target="_blank" rel="noopener">GitHub</a>
       </nav>
       <div class="nav-right">
@@ -465,6 +560,66 @@
         </div>
       </div>
     </section>
+
+    <section id="developer" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="dev_sec_title">Developer &amp; Organization</h2>
+          <p data-i18n="dev_sec_sub">Built and maintained by Badiuzzaman Majnu at TechZone IT — reach out directly for support, feedback, or custom software.</p>
+        </div>
+        <div class="dev-grid">
+          <div class="profile-card dev-card">
+            <div class="profile-card-head">
+              <span class="profile-icon ic-purple">&#128100;</span>
+              <h3 data-i18n="dev_card_title">Developer</h3>
+            </div>
+            <div class="profile-center">
+              <div class="dev-avatar-ring">
+                <img src="./assets/BMajnu.jpg" alt="Badiuzzaman Majnu" class="dev-avatar-img" loading="lazy" />
+              </div>
+              <h4 class="profile-name">Badiuzzaman Majnu</h4>
+              <div class="profile-role" data-i18n="dev_role">Designer &bull; Developer &bull; Freelancer</div>
+              <div class="profile-quote">&ldquo;Crafting digital experiences with passion and precision&rdquo;</div>
+              <div class="social-pill-row">
+                <a class="social-pill sp-whatsapp" href="https://wa.me/8801796072129" target="_blank" rel="noopener">&#128172; WhatsApp</a>
+                <a class="social-pill sp-telegram" href="https://t.me/+8801796072129" target="_blank" rel="noopener">&#9992; Telegram</a>
+                <a class="social-pill sp-email" href="mailto:badiuzzamanmajnu786@gmail.com?subject=Unified%20Terminal%20Commander">&#9993; Email</a>
+                <a class="social-pill sp-facebook" href="https://www.facebook.com/bmajnu786" target="_blank" rel="noopener">&#127760; Facebook</a>
+                <a class="social-pill sp-phone" href="tel:+8801796072129">&#128222; +8801796072129</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-card org-card">
+            <div class="profile-card-head">
+              <span class="profile-icon ic-gold">&#127970;</span>
+              <h3 data-i18n="org_card_title">Our Organization</h3>
+            </div>
+            <div class="profile-center">
+              <div class="org-logo-frame">
+                <img src="./assets/techzone-logo.png" alt="TechZone IT Logo" class="org-logo-img" loading="lazy" />
+              </div>
+              <h4 class="org-name">TechZone IT</h4>
+              <div class="org-name-bn">টেকজোন আইটি</div>
+              <div class="org-slogan">&ldquo;সকল প্রযুক্তি সমাধান এক জায়গায়&rdquo;</div>
+              <a class="org-address-btn" href="https://maps.google.com/?q=Aditmari,Lalmonirhat" target="_blank" rel="noopener">
+                &#128205; Station Road, Aditmari, Lalmonirhat (স্টেশন রোড, আদিতমারী, লালমনিরহাট)
+              </a>
+              <div class="social-pill-row">
+                <a class="social-pill sp-gold" href="tel:+8801796072129">&#128222; 01796072129</a>
+                <a class="social-pill sp-blue" href="tel:+8801717444557">&#128222; 01717444557</a>
+              </div>
+              <div class="org-zones">
+                <span>Software &amp; AI Apps</span>
+                <span>Web &amp; Automation</span>
+                <span>Graphics &amp; Design</span>
+                <span>IT Support &amp; Training</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div id="lightbox" class="lightbox" onclick="this.classList.remove('open')">
@@ -473,7 +628,7 @@
 
   <footer>
     <div class="container">
-      <p data-i18n="footer_txt">Unified Terminal Commander v2.2.0 (Extension v3.0.0) &bull; Built by TechZone IT (BMajnu) &bull; Zero-Credit AI Coding for Windows</p>
+      <p data-i18n="footer_txt">Crafted with precision by Badiuzzaman Majnu &bull; TechZone IT &bull; Unified Terminal Commander v2.2.0 (Extension v3.0.0)</p>
       <p style="margin-top:8px;">
         <a href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases" target="_blank" rel="noopener">GitHub Repository</a> &middot;
         <a href="https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/tag/v2.2.0" target="_blank" rel="noopener">v2.2.0 Release Notes</a> &middot;
@@ -518,7 +673,7 @@
 
     const I18N = {
       en: {
-        nav_zero: 'Zero-Credit Coding', nav_preview: 'App Screenshots', nav_setup: '3-Step Setup', nav_dl: 'Download v2.2.0',
+        nav_zero: 'Zero-Credit Coding', nav_preview: 'App Screenshots', nav_setup: '3-Step Setup', nav_dev: 'Developer', nav_dl: 'Download v2.2.0',
         hero_badge1: '$0 API Credits • Zero-Cost AI Coding',
         hero_badge2: 'Desktop App v2.2.0 • Browser Extension v3.0.0',
         hero_title: 'Code Directly on Your Windows PC with Zero Credits & Zero API Cost',
@@ -541,10 +696,15 @@
         s1_t: 'Install & Start Tunnel', s1_d: 'Run UnifiedTerminalCommander-Setup-2.2.0.exe, open MCP Setup, choose Quick Tunnel (instant, no signup) or ngrok Free Static Domain, and click Start Tunnel.',
         s2_t: 'Copy Private MCP URL', s2_d: 'Click Copy URL to copy your encrypted https://.../mcp/<secret> endpoint. All local routes stay strictly blocked (403) over the tunnel.',
         s3_t: 'Connect AI Chat & Extension v3.0.0', s3_d: 'Paste the URL into Gemini / Claude / ChatGPT / Cursor -> Add MCP Server, and load Extension v3.0.0 from %LOCALAPPDATA%\\UnifiedTerminalCommander\\light-mcp-extension.',
-        footer_txt: 'Unified Terminal Commander v2.2.0 (Extension v3.0.0) • Built by TechZone IT (BMajnu) • Zero-Credit AI Coding for Windows'
+        dev_sec_title: 'Developer & Organization',
+        dev_sec_sub: 'Built and maintained by Badiuzzaman Majnu at TechZone IT — reach out directly for support, feedback, or custom software.',
+        dev_card_title: 'Developer',
+        dev_role: 'Designer • Developer • Freelancer',
+        org_card_title: 'Our Organization',
+        footer_txt: 'Crafted with precision by Badiuzzaman Majnu • TechZone IT • Unified Terminal Commander v2.2.0 (Extension v3.0.0)'
       },
       bn: {
-        nav_zero: 'জিরো-ক্রেডিট কোডিং', nav_preview: 'অ্যাপ স্ক্রিনশট', nav_setup: '৩-ধাপে সেটআপ', nav_dl: 'ডাউনলোড v2.2.0',
+        nav_zero: 'জিরো-ক্রেডিট কোডিং', nav_preview: 'অ্যাপ স্ক্রিনশট', nav_setup: '৩-ধাপে সেটআপ', nav_dev: 'ডেভেলপার', nav_dl: 'ডাউনলোড v2.2.0',
         hero_badge1: '$0 API ক্রেডিট • বিনা খরচে AI কোডিং',
         hero_badge2: 'ডেস্কটপ অ্যাপ v2.2.0 • ব্রাউজার এক্সটেনশন v3.0.0',
         hero_title: 'জিরো ক্রেডিট ও বিনা খরচে আপনার Windows পিসিতে প্রফেশনাল AI কোডিং করুন',
@@ -567,7 +727,12 @@
         s1_t: 'ইনস্টল করুন ও টানেল চালু করুন', s1_d: 'UnifiedTerminalCommander-Setup-2.2.0.exe রান করুন, MCP Setup পেজে যান, Quick Tunnel (লগইন লাগবে না) বা ngrok Free Static Domain বেছে Start Tunnel ক্লিক করুন।',
         s2_t: 'প্রাইভেট MCP URL কপি করুন', s2_d: 'Copy URL ক্লিক করে আপনার এনক্রিপ্টেড https://.../mcp/<secret> লিংকটি কপি করুন। টানেলে বাকি সব লোকাল রুট সুরক্ষিত (403) থাকে।',
         s3_t: 'AI চ্যাট ও এক্সটেনশন v3.0.0 যুক্ত করুন', s3_d: 'Gemini / Claude / ChatGPT / Cursor-এ Add MCP Server-এ URL পেস্ট করুন এবং %LOCALAPPDATA%\\UnifiedTerminalCommander\\light-mcp-extension থেকে এক্সটেনশন v3.0.0 লোড করুন।',
-        footer_txt: 'Unified Terminal Commander v2.2.0 (Extension v3.0.0) • নির্মাতা TechZone IT (BMajnu) • Windows-এর জন্য জিরো-ক্রেডিট AI কোডিং'
+        dev_sec_title: 'ডেভেলপার ও প্রতিষ্ঠান',
+        dev_sec_sub: 'Badiuzzaman Majnu (TechZone IT) কর্তৃক নির্মিত ও পরিচালিত — সাপোর্ট, ফিডব্যাক বা কাস্টম সফটওয়্যারের জন্য সরাসরি যোগাযোগ করুন।',
+        dev_card_title: 'ডেভেলপার',
+        dev_role: 'ডিজাইনার • ডেভেলপার • ফ্রিল্যান্সার',
+        org_card_title: 'আমাদের প্রতিষ্ঠান',
+        footer_txt: 'নির্মাতা: Badiuzzaman Majnu • TechZone IT • Unified Terminal Commander v2.2.0 (Extension v3.0.0)'
       }
     };
 

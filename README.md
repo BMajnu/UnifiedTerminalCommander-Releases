@@ -79,7 +79,16 @@ Paid AI IDEs burn `$20–$200+/month` in fast-request credits and token overages
 
 ---
 
+## Developer & Organization
+
+| Developer | Our Organization |
+| :---: | :---: |
+| <img src="docs/assets/BMajnu.jpg" alt="Badiuzzaman Majnu" width="96" style="border-radius:50%;" /><br/>**Badiuzzaman Majnu**<br/>*Designer · Developer · Freelancer*<br/>*"Crafting digital experiences with passion and precision"* | <img src="docs/assets/techzone-logo.png" alt="TechZone IT Logo" width="96" /><br/>**TechZone IT (টেকজোন আইটি)**<br/>*"সকল প্রযুক্তি সমাধান এক জায়গায়"*<br/>📍 [Station Road, Aditmari, Lalmonirhat (স্টেশন রোড, আদিতমারী, লালমনিরহাট)](https://maps.google.com/?q=Aditmari,Lalmonirhat) |
+| [![WhatsApp](https://img.shields.io/badge/WhatsApp-+8801796072129-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/8801796072129) [![Telegram](https://img.shields.io/badge/Telegram-+8801796072129-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/+8801796072129)<br/>[![Email](https://img.shields.io/badge/Email-badiuzzamanmajnu786@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:badiuzzamanmajnu786@gmail.com?subject=Unified%20Terminal%20Commander) [![Facebook](https://img.shields.io/badge/Facebook-bmajnu786-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/bmajnu786)<br/>📞 `+8801796072129` · GitHub: [@BMajnu](https://github.com/BMajnu) | 📞 `01796072129` · `01717444557`<br/>**Services:** `Software & AI Apps` · `Web & Automation` · `Graphics & Design` · `IT Support & Training` |
+
+---
+
 ## Security & Privacy
 - Zero hardcoded domains, API keys, or personal credentials in the app or installer.
 - Remote MCP access is strictly isolated to your randomly generated `/mcp/<secret-token>` path (rotatable in 1 click).
-- Built by **TechZone IT (`BMajnu`)** · See full [`CHANGELOG.md`](CHANGELOG.md).
+- Crafted with precision by **Badiuzzaman Majnu** · **TechZone IT** · See full [`CHANGELOG.md`](CHANGELOG.md).
