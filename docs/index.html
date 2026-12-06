@@ -9,6 +9,9 @@
   <meta name="author" content="TechZone IT (BMajnu)" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Open Graph / Social SEO -->
   <meta property="og:type" content="website" />
@@ -53,9 +56,14 @@
       --blue: #3b82f6;
       --emerald: #22c55e;
       --purple: #a855f7;
-      --font: "Segoe UI", -apple-system, BlinkMacSystemFont, "Hind Siliguri", Roboto, sans-serif;
+      --font-en: "Plus Jakarta Sans", "Hind Siliguri", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-bn: "Hind Siliguri", "Plus Jakarta Sans", "Noto Sans Bengali", "Segoe UI", sans-serif;
+      --font: var(--font-en);
       --mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
     }
+    html[lang="bn"] { --font: var(--font-bn); }
+    html[lang="bn"] .hero h1 { font-weight: 700; line-height: 1.26; letter-spacing: 0; }
+    html[lang="bn"] h2, html[lang="bn"] h3 { font-weight: 700; letter-spacing: 0; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
@@ -510,8 +518,8 @@
         nav_zero: 'জিরো-ক্রেডিট কোডিং', nav_preview: 'অ্যাপ স্ক্রিনশট', nav_setup: '৩-ধাপে সেটআপ', nav_dl: 'ডাউনলোড v2.2.0',
         hero_badge1: '$0 API ক্রেডিট • বিনা খরচে AI কোডিং',
         hero_badge2: 'ডেস্কটপ অ্যাপ v2.2.0 • ব্রাউজার এক্সটেনশন v3.0.0',
-        hero_title: 'জিরো ক্���েডিট ও বিনা খরচে আপনার Windows পিসিতে প্রফেশনাল AI কোডিং করুন',
-        hero_sub: 'প্রতি মাসে $20–$200 IDE ক্রেডিট খরচ করার দিন শেষ। আপনার সাধারণ Google Gemini, AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi ও Grok চ্যাটকে সরাসরি লোকাল PowerShell টার্মিনাল, ফাইল, Git ও লাইভ ব্রাউ���ারের সাথে যুক্ত করুন।',
+        hero_title: 'জিরো ক্রেডিট ও বিনা খরচে আপনার Windows পিসিতে প্রফেশনাল AI কোডিং করুন',
+        hero_sub: 'প্রতি মাসে $20–$200 IDE ক্রেডিট খরচ করার দিন শেষ। আপনার সাধারণ Google Gemini, AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi ও Grok চ্যাটকে সরাসরি লোকাল PowerShell টার্মিনাল, ফাইল, Git ও লাইভ ব্রাউজারের সাথে যুক্ত করুন।',
         cta_download: 'Windows ইনস্টলার ডাউনলোড (v2.2.0)', cta_preview: 'পেজ-বাই-পেজ UI দেখুন', cta_github: 'GitHub রিলিজ ও ডক্স',
         m1: 'অতিরিক্ত API খরচ', m2: 'নেটিভ Windows MCP টুল', m3: 'সাপোর্টেড AI চ্যাট প্ল্যাটফর্ম', m4: 'সহজ কুইক সেটআপ',
         zc_title: 'হাতের কাছেই AI চ্যাট থাকতে কেন প্রতি মাসে ক্রেডিট কিনবেন?',
