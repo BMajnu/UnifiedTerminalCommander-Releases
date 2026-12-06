@@ -9,6 +9,9 @@
   <meta name="author" content="TechZone IT (BMajnu)" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/" />
+  <link rel="alternate" hreflang="en" href="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/?lang=en" />
+  <link rel="alternate" hreflang="bn" href="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/?lang=bn" />
+  <link rel="alternate" hreflang="x-default" href="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
@@ -26,21 +29,47 @@
   <meta name="twitter:description" content="Connect Gemini, Claude, ChatGPT, DeepSeek & Qwen directly to your local Windows workstation with zero API credits." />
   <meta name="twitter:image" content="https://bmajnu.github.io/UnifiedTerminalCommander-Releases/screenshots/01-mission-control.png" />
 
-  <!-- Structured Data (JSON-LD) -->
+  <!-- Structured Data (JSON-LD: SoftwareApplication + FAQPage + HowTo) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Unified Terminal Commander",
-    "applicationCategory": "DeveloperApplication",
-    "operatingSystem": "Windows 10, Windows 11",
-    "softwareVersion": "2.2.0",
-    "url": "https://bmajnu.github.io/UnifiedTerminalCommander-Releases/",
-    "downloadUrl": "https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe",
-    "description": "Zero-credit, zero-API-cost Windows MCP Host and Browser Extension bridging Gemini, Claude, ChatGPT, DeepSeek, Qwen, Kimi, and Cursor to your local PowerShell terminal, codebase, and browser.",
-    "author": { "@type": "Organization", "name": "TechZone IT (BMajnu)" },
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-  }
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Unified Terminal Commander",
+      "alternateName": ["Unified Terminal Commander MCP", "UMCP"],
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "softwareVersion": "2.2.0",
+      "url": "https://bmajnu.github.io/UnifiedTerminalCommander-Releases/",
+      "downloadUrl": "https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe",
+      "screenshot": "https://bmajnu.github.io/UnifiedTerminalCommander-Releases/screenshots/01-mission-control.png",
+      "featureList": "Zero-credit AI coding, 37+ Windows MCP tools, Stateful PowerShell PTY, Surgical edit_block, Ripgrep search, Live Activity workspace, Plugins & Agent Skills Hub, Browser Extension v3.0.0",
+      "description": "Free zero-credit, zero-API-cost Windows MCP Host and Browser Extension bridging Google Gemini, AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi, and Cursor to your local PowerShell terminal, codebase, and browser.",
+      "author": { "@type": "Organization", "name": "TechZone IT (BMajnu)", "url": "https://github.com/BMajnu" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Unified Terminal Commander?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Unified Terminal Commander is a native Windows MCP (Model Context Protocol) Host and Chrome/Brave/Edge Browser Extension (v3.0.0) that lets you code directly on your local PC using Gemini, Claude, ChatGPT, DeepSeek, Qwen, Kimi, or Cursor with zero extra API credits." }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Zero-Credit AI Coding work without paying for Cursor or API fees?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Instead of burning $20-$200/month on paid IDE credits, Unified Terminal Commander bridges your existing web AI chats directly to 37+ local Windows tools (PowerShell PTY, surgical file editing, ripgrep search, Git, and live browser control) over Local MCP or an encrypted HTTPS tunnel." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install Unified Terminal Commander on Windows?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Download and run UnifiedTerminalCommander-Setup-2.2.0.exe from the official GitHub Releases page (no admin rights required), start a Quick Tunnel or ngrok Free Static Domain in MCP Setup, copy your private MCP URL, and paste it into Gemini, Claude, ChatGPT, or Cursor." }
+        }
+      ]
+    }
+  ]
   </script>
 
   <style>
@@ -546,6 +575,10 @@
     let currentShot = 0;
 
     function detectInitialLang() {
+      try {
+        const qp = new URLSearchParams(window.location.search).get('lang');
+        if (qp === 'en' || qp === 'bn') return qp;
+      } catch {}
       const saved = localStorage.getItem('umcp_landing_lang');
       if (saved === 'en' || saved === 'bn') return saved;
       try {

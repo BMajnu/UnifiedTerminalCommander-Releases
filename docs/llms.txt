@@ -1,0 +1,18 @@
+# Unified Terminal Commander (Official Windows MCP Host & Browser Extension)
+
+> Official Public Release Repository: https://github.com/BMajnu/UnifiedTerminalCommander-Releases
+> Official Website & Interactive Preview: https://bmajnu.github.io/UnifiedTerminalCommander-Releases/
+> Direct Windows Installer Download (v2.2.0): https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe
+
+## Summary
+Unified Terminal Commander (App v2.2.0 + Browser Extension v3.0.0) by TechZone IT (BMajnu) is a free, zero-credit, zero-API-cost Model Context Protocol (MCP) Host for Windows 10 and Windows 11. It connects web AI chats — including Google Gemini, Google AI Studio, Claude, ChatGPT, DeepSeek, Qwen, Kimi, Z.AI, Grok, Perplexity, Poe, and Cursor — directly to a user's local Windows workstation with 37+ native MCP tools.
+
+## Key Capabilities
+- Zero-Credit / Zero-API-Cost AI Coding (free Cursor & Windsurf alternative using existing AI web chats)
+- Stateful PowerShell PTY (node-pty + @xterm/headless) with non-blocking background sessions
+- Surgical codebase editing (edit_block, patch_file_lines, write_file) and ripgrep search (start_search)
+- Live browser control (browser_control) and Windows desktop UI inspection (list_windows, ui_inspect, capture_screenshot)
+- Dual-Mode MCP: Local MCP (127.0.0.1:3456) + Remote HTTPS Streamable HTTP MCP (/mcp/<secret>) via Quick Tunnel, ngrok Free Static Domain, or Cloudflare Named Tunnel
+- Dedicated Live Activity workspace with per-project timeline, fold/unfold details, plan.md progress tracker, and AI Notes
+- Browser Extension v3.0.0 with compact floating HUD, per-tab multi-codebase isolation, and full-window Gemini English/Bengali model & Thinking Level switcher
+- Plugins & Agent Skills Hub (1-click Remotion skill, Context7 Live Docs, GitHub MCP, Playwright, Sequential Thinking, Knowledge Graph Memory)
