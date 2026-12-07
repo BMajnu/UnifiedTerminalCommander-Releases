@@ -132,24 +132,25 @@
     }
     .nav-inner {
       display: flex; align-items: center; justify-content: space-between;
-      height: 64px; gap: 16px;
+      height: 64px; gap: 14px;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 16px; white-space: nowrap; flex-shrink: 0; }
     .brand-icon {
       width: 34px; height: 34px; border-radius: 10px;
       background: linear-gradient(135deg, #0284c7, #2563eb, #4f46e5);
-      display: inline-flex; align-items: center; justify-content: center;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
       box-shadow: 0 4px 14px rgba(37,99,235,0.4);
     }
-    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 13.5px; color: var(--muted); }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 13.5px; color: var(--muted); white-space: nowrap; }
+    .nav-links a { white-space: nowrap; }
     .nav-links a:hover { color: #fff; }
-    .nav-right { display: flex; align-items: center; gap: 10px; }
+    .nav-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; white-space: nowrap; }
     .lang-switch {
       display: inline-flex; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 999px; padding: 3px; gap: 2px;
+      border-radius: 999px; padding: 3px; gap: 2px; flex-shrink: 0;
     }
     .lang-btn {
-      border: none; background: transparent; color: var(--muted);
+      border: none; background: transparent; color: var(--muted); white-space: nowrap;
       padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer;
     }
     .lang-btn.active { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; }
@@ -158,7 +159,7 @@
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       padding: 12px 22px; border-radius: 10px; font-size: 14px; font-weight: 700;
-      border: 1px solid var(--border); background: var(--surface); color: #fff;
+      border: 1px solid var(--border); background: var(--surface); color: #fff; white-space: nowrap;
       cursor: pointer; transition: transform 0.12s, border-color 0.15s, background 0.15s;
     }
     .btn:hover { transform: translateY(-1px); border-color: var(--cyan); background: var(--surface-2); }
@@ -408,7 +409,7 @@
         <span class="brand-icon" style="background: transparent; box-shadow: 0 4px 14px rgba(56,189,248,0.28);">
           <img src="assets/favicon-48.png" alt="Unified Terminal Commander Logo" width="34" height="34" style="border-radius: 9px; display: block;" />
         </span>
-        <span>FreeCoder MCP <small style="font-weight:600;color:var(--muted);font-size:12px;">(Unified Terminal Commander)</small></span>
+        <span>FreeCoder MCP</span>
       </a>
       <nav class="nav-links">
         <a href="#zero-cost" data-i18n="nav_zero">Zero-Credit Coding</a>
