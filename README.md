@@ -1,3 +1,10 @@
+> **Notice: Unified Terminal Commander has been rebranded to [FreeCoder MCP](https://bmajnu.github.io/FreeCoder-MCP/)!**
+>
+> - **Official Website (v2.4.2):** [https://bmajnu.github.io/FreeCoder-MCP/](https://bmajnu.github.io/FreeCoder-MCP/)
+> - **Official GitHub Repository & Latest Installer:** [https://github.com/BMajnu/FreeCoder-MCP](https://github.com/BMajnu/FreeCoder-MCP)
+> - **Latest Release (v2.4.2 — 43 MCP Tools + Two-Tier Persistent Memory):** [FreeCoderMCP-Setup-2.4.2.exe](https://github.com/BMajnu/FreeCoder-MCP/releases/latest/download/FreeCoderMCP-Setup-2.4.2.exe)
+
+---
 <div align="center">
 
 # Unified Terminal Commander — Zero-Credit AI Coding MCP Host for Windows
